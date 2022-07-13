@@ -1,9 +1,12 @@
 
 ## Marco Zero da cidade de São Paulo
 
-`BR~HZJCCGBM` é o OSMcode de ~5x8 metros sobre o Marco Zero:
+`BR~HZJCCGBM` é o OSMcode de ~5x8 metros (retângulo de 32 m2) sobre o Marco Zero:
 
 ![image](https://user-images.githubusercontent.com/1651447/178628730-39b39c2a-994f-46cd-851c-b28040d08b38.png)
+
+![image](https://user-images.githubusercontent.com/1651447/178629550-85ee7319-5374-4505-9fee-2aa32c86dfdb.png)
+
 
 No link podemos ver http://osm.codes/BR~HZJCC
 
