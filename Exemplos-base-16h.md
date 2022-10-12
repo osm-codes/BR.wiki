@@ -9,7 +9,10 @@ A célula de cobertura `F`  está localizado no extremo sul,
 
 Depois optamos por uma subdivisão mais ampla para comportar eventual ampliação do mar territorial.
 
-![image](https://user-images.githubusercontent.com/1651447/195406549-329eb4d0-e828-4a07-8c6e-5419fe46500d.png)
+![image](https://user-images.githubusercontent.com/1651447/195408373-eeef673f-9733-4932-9221-5cade7c5a2aa.png)
+
+
+
 
 
 
