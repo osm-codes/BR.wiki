@@ -26,4 +26,11 @@ http://osm.codes/BR~HZJ
 
 ![image](https://user-images.githubusercontent.com/1651447/178629250-6dda8b3b-3d0e-46f8-a00b-200d6fb68500.png)
 
-## Colombia
+### Piracicaba
+
+ops, sem cobertura http://osm.codes/BR-SP-Piracicaba
+Ex Museu da Água:
+* https://www.wikidata.org/wiki/Q108220438
+* http://osm.codes/geo:-22.7171875,-47.6528125
+* https://plus.codes/589J78MW+4V
+
