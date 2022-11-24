@@ -1,5 +1,7 @@
 ## BR-SP-SaoPaulo
-<img align="right" src="https://user-images.githubusercontent.com/1651447/203868629-c72702d4-502d-4f0e-ac33-9db49b07aec3.png"/>
+<img align="right" src="https://user-images.githubusercontent.com/1651447/203873519-436ef1fb-b489-4f40-844a-9512efb92d82.png"/>
+
+<!-- img align="right" src="https://user-images.githubusercontent.com/1651447/203868629-c72702d4-502d-4f0e-ac33-9db49b07aec3.png"/ -->
 
 A cobertura base16h1c de [BR-SP-SaoPaulo](https://osm.codes/BR-SP-SaoPaulo) é o conjunto do nível *L5* (32.77 km de lado)<br/> &nbsp; {DF6J, DF6L, DF6M, DFCJ, DFCK}.
 
