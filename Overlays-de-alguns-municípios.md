@@ -17,5 +17,15 @@ Aqui temos 27 overlays:<br/> &nbsp; {DF69T, DF6AV, DF6BN, DF6BS, DF6BT, DF6BZ,
 
 
 ## BR-SP-Campinas
+<img align="right" src="https://user-images.githubusercontent.com/1651447/203874696-6e738808-db38-43f2-a030-cac39c80eb6c.png"/>
+
+A cobertura-base de [Campinas](https://osm.codes/BR-SP-Campinas) tem 5 itens já consolidados.
+
+O *overley* proposto seria o seguinte, com 22 itens {DF9EZ, DFB4N, DFB4P, DFB4Q, DFB4R, DFB4S, DFB4V, DFB4Z, DFB5S, DFB5T, DFB5Z, DFB6Q, DFB6R, DFB6V, DFB7N, DFB7P, DFB7Q, DFB7R, DFB7S, DFB7T, DFB7V, DFE0T, DFE2N}.
+
+Com o total de 22+5=27 ainda restam 5.
+
+![image](https://user-images.githubusercontent.com/1651447/203874540-52adcbca-144e-45ae-a827-d6f08024e4d5.png)
+
 
 ...
