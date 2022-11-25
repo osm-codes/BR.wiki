@@ -6,4 +6,11 @@ Welcome to the BR_new wiki!
 
 Exemplo da célula [BR-SP-Campinas~HBMD](https://osm.codes/BR-SP-Campinas~HBMD) (32 metros de lado), em sua representação **postal**, que oferece apenas mais duas opções de células menores, exemplificadas por:  [HBMF0](https://osm.codes/BR-SP-Campinas~HBMF0) e [HBMF20](https://osm.codes/BR-SP-Campinas~HBMF20).
 
-Exemplo da **mesma célula**, agora em sua representação **científica** [BR+DFB5AA9BJ](https://osm.codes/BR+DFB5AA9BJ), permitndo o uso ma graduação muito maior antes de chegar no metro:  ...
+Correspondem respectivamente aos níveis hierárquicos *L*15 (32 m de lado), *L*17½ (\~5,6 m) e *L*20 (1 m). 
+
+Entre os níveis *L*15 e *L*20 teríamos  *L*15½, *L*16, etc. mas a base32 do OSMcode postal não consegue representa-los. Apenas a base16h, menos compacta e utilizada no OSMcode de notação científica, tem a capacidade de representar todos os níveis.
+
+
+Exemplo da **mesma célula**, agora em sua representação **científica** [BR+DFB5AA9BJ](https://osm.codes/BR+DFB5AA9BJ), permitndo o uso ma graduação muito maior antes de chegar no metro:  DFB5AA9BQ, DFB5AA9BQ, DFB5AA9E0, DFB5AA9E1G, DFB5AA9E4J, DFB5AA9E4Q, DFB5AA9E50, ...
+
+![image](https://user-images.githubusercontent.com/1651447/203974692-37ed5bbb-2024-4dba-b802-a2f256802cce.png)
