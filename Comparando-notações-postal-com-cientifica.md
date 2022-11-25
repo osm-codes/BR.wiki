@@ -4,7 +4,7 @@ Comparando tamanhos de célula e sua representação através de OSMcodes postal
 
 Exemplo da célula [BR-SP-Campinas~HBMD](https://osm.codes/BR-SP-Campinas~HBMD) (32 metros de lado), em sua representação **postal**, que oferece apenas mais duas opções de células menores, exemplificadas por:  [HBMF0](https://osm.codes/BR-SP-Campinas~HBMF0) e [HBMF20](https://osm.codes/BR-SP-Campinas~HBMF20).
 
-Correspondem respectivamente aos níveis hierárquicos *L*15 (32 m de lado), *L*17½ (\~5,6 m) e *L*20 (1 m). 
+Correspondem respectivamente aos níveis hierárquicos <br/> *L*15 (32 m de lado), *L*17½ (\~5,6 m) e *L*20 (1 m). 
 
 Entre os níveis *L*15 e *L*20 teríamos  *L*15½, *L*16, etc. mas a base32 do OSMcode postal não consegue representa-los. Apenas a base16h, menos compacta e utilizada no OSMcode de notação científica, tem a capacidade de representar todos os níveis.
 
