@@ -21,6 +21,8 @@ Aqui temos 27 overlays:<br/> &nbsp; {DF69T, DF6AV, DF6BN, DF6BS, DF6BT, DF6BZ,
 
 A cobertura-base de [Campinas](https://osm.codes/BR-SP-Campinas) tem 5 itens já consolidados.
 
+![image](https://user-images.githubusercontent.com/1651447/203874947-7ddf5c44-f827-4444-ac48-224d9baccb50.png)
+
 O *overley* proposto seria o seguinte, com 22 itens {DF9EZ, DFB4N, DFB4P, DFB4Q, DFB4R, DFB4S, DFB4V, DFB4Z, DFB5S, DFB5T, DFB5Z, DFB6Q, DFB6R, DFB6V, DFB7N, DFB7P, DFB7Q, DFB7R, DFB7S, DFB7T, DFB7V, DFE0T, DFE2N}.
 
 Com o total de 22+5=27 ainda restam 5.
@@ -28,4 +30,11 @@ Com o total de 22+5=27 ainda restam 5.
 ![image](https://user-images.githubusercontent.com/1651447/203874540-52adcbca-144e-45ae-a827-d6f08024e4d5.png)
 
 
-...
+## BR-PA-Altamira
+O maior município do Brasil, [Altamira](https://osm.codes/BR-PA-Altamira), tem cobertura-base de 12 células, e, para sua mancha urbana bastam 
+7 células: {211FP,211FS,211FT,211FV,211FZ,2135N,2135Q}.
+
+Eventualmente as vizinhanças podem ser consideradas zonas de expanção, seriam mais 5 células: {211K,211L,211M,213K,214L}.
+
+Com o total de 12+7+5=24 consumidas, ainda restariam 8 de reserva.
+
