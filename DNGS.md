@@ -118,8 +118,7 @@ In conclusion, the DNGS standard allows each country to define the best grid sys
 
 - **Table 1:** Differences between DGGS and DNGS grid specifications, emphasizing aspects like cell size standardization and the precision level that DNGS achieves compared to DGGS.
 
-![image1](https://github.com/user-attachments/assets/3f03ddf0-00b2-435a-a228-1fa003746b2d)
-
+![artigo-tab1-En](https://github.com/user-attachments/assets/28304939-bba6-45f5-a3f0-3d38db96e3a8)
 
 **Implementation Note:**
 As of now (2024), the AddressForAll Institute is advancing the official implementation of the DNGS standard in Cameroon and actively proposing its adoption to other nations.
