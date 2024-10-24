@@ -1,10 +1,6 @@
 The document appears to be a technical paper discussing a proposed adaptation of the ISO 19170-1 standard for Discrete Global Grid Systems (DGGS) to meet the requirements of National Spatial Data Infrastructures (NSDIs). The proposal introduces the Discrete National Grid System (DNGS) as a variant better suited for national applications, such as census, postal services, and territorial demarcation. 
 
-I will begin translating the document into English. It might take a little time, so I'll provide sections as I go. Let's start with the title and the authors' details.
 
----
-
-**Title:**
 **DNGS STANDARD: A PROPOSAL FOR ADAPTING THE ISO 19170-1 (DGGS) STANDARD TO NSDI REQUIREMENTS**
 
 **Authors:**
@@ -27,9 +23,7 @@ I will begin translating the document into English. It might take a little time,
 
 ---
 
-I'll proceed with the rest of the content, translating section by section.
-
-**Translation - Section 1: Introduction**
+**Introduction**
 
 National hierarchical grid systems like the "Ordnance Survey National Grid" of England have been in use for decades. Some of these systems have proven to be more versatile when their cells are identified by short, readable labels known as "hierarchical geocodes." When both the grid standard and the geocodes are developed together, they can meet application requirements more effectively.
 
@@ -39,9 +33,8 @@ A significant technological advancement for this type of hierarchical grid occur
 
 The DGGS is an ambitious standard aimed at global grids, but it still lacks a global equal-area projection with satisfactory precision across all nations. It is important to note that promising proposals, such as the Disdyakis Triacontahedron, still require years of technological development and consensus. As a result, the DGGS is not yet suitable for use by official statistical organizations responsible for national censuses or applications related to land demarcation.
 
----
 
-**Translation - Section 2: Challenges and Proposals for Adapting DGGS**
+**Challenges and Proposals for Adapting DGGS**
 
 There is a wide variety of technologies adhering to the DGGS, but these are still quite recent, and few are open and free of patents, amplifying the issue of compatibility among different implementations of this standard. Another obstacle to using DGGS solutions is the adoption of geocodes: the ISO standard is silent on this aspect. Standardized national geocodes are needed for data visualization, preliminary land demarcation in digital registries, general human communication (e.g., address points, postal codes, or disaster zoning), as well as interoperability between geocodes and other applications.
 
@@ -61,7 +54,7 @@ As in the DNGS standard, grids can include information linking cells to represen
 
 ---
 
-**Translation - Section 3: Information Systems and DNGS Implementation**
+**Information Systems and DNGS Implementation**
 
 In the DNGS standard, grids can contain information linking cells to representations of geofields and geo-objects, which allows for the implementation of robust systems and tools for the registration and dissemination of official information:
 
@@ -87,10 +80,6 @@ As of 2024, the AddressForAll Institute is officially implementing the DNGS stan
 In the DNGS standard, the grid is composed of standardized-size cells, ensuring precision down to one square meter. This structure is illustrated in the table of powers of two, covering levels from 0 to 20 for Brazil and from 0 to 18 for Colombia, allowing for an efficient and organized representation of geocodes.
 
 The DNGS standard seeks to incorporate as many definitions from the DGGS standard as possible. Compatibility breaks occur in a few cases, limited to situations where the DGGS refers to the concept of a global domain ("model of the Earth"). When comparing the two, the constraints presented in Table 1, such as the requirement for a minimum resolution of one square meter, characterize DNGS as a specialization of DGGS. Using the normative text from the 2017 OGC, few requirements undergo adaptation, and consequently, few elements of the DGGS API are modified in the DNGS API: “Requirement 1 - Core Data Model” is partially modified; “Requirement 2 - Reference Frame - Global Domain – Surface Area Equivalence” is partially modified by explicitly substituting “Global Domain” with “National Domain.” All other "requirements" are maintained. Where the term “initial discrete global” is used, it can be rewritten without loss of generality, as in version 2 of the OGC standard, using the term “Domain” instead of "global."
-
----
-
-**Translation - Final Sections: Conclusion and References**
 
 **Conclusion**
 
